@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odin-Sign-Up-Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="odin-leave-image">
+      <img src="./images/odin-forest.jpg" alt="odin-forest">
+      <div class="layer">
+        <img src="./images/odin-lined.jpg" alt="odin-lined">
+        <h1>ODIN</h1>
+      </div> 
+    </div> 
+
+    <div class="form-section">
+      <div class="form-intro-text">
+        <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <span class="italic">now</span> to get started</p> 
+        <p>You <span class="italic">know you want to.</span></p> 
+      </div>  
+
+      <form action="" method="post" class="odin-form-container">
+        <div class="odin-form">
+           <h4>Let's do this!</h4>
+           <div class="my-form">
+             <div>
+               <label for="first_name">First Name</label>
+               <input type="text" name="first_name" id="first_name" pattern="^([A-Z][a-z]*)" title="Each word must start with a capital letter." required>  
+             </div>  
+             <div>
+               <label for="last_name">Last Name</label>
+               <input type="text" name="first_name" id="first_name" pattern="^([A-Z][a-z]*)" title="Each word must start with a capital letter." required>  
+             </div>  
+             <div>
+               <label for="user_email">Email</label>
+               <input type="email" name="user_email" id="user_email" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" required>  
+             </div>  
+             <div>
+               <label for="user_number">Phone Number</label>
+               <input type="tel" name="user_number" id="user_number" pattern="^\+?[1-9]\d{7,14}$" title="Use digits only, optionally starting with +, 8–15 digits (e.g., +2348012345678)"  required>  
+             </div>  
+             <div>
+               <label for="user_password">Password</label>
+               <input type="password" name="user_password" id="user_password" pattern="^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$" title="At least 8 characters, with at least one letter and one number" required>  
+             </div>  
+             <div>
+               <label for="user_confirm_password">Confirm Password</label>
+               <input type="password" name="user_confirm_password" id="user_confirm_password" pattern="^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$" title="At least 8 characters, with at least one letter and one number" required>  
+             </div>  
+           </div> 
+        </div>
+        <div class="btn">
+          <button type="submit">Create Account</button>
+          <p class="login">Already have an account? <a href="#">Log in</a></p>
+        </div>  
+      </form>
+    </div>
+  </div>   
+</body>
+</html>

@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap');
+
+
+
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+}
+
+
+
+body {
+    font-family: "Libertinus Sans", sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+
+.odin-leave-image {
+   display: none; 
+}
+
+
+
+.form-intro-text,
+.odin-form,
+.btn {
+   padding: 20px 15px; 
+}
+
+
+.form-intro-text {
+   max-width: 600px; 
+}
+
+
+
+.form-intro-text > p:first-of-type {
+    margin-bottom: 18px;
+}
+
+
+.form-intro-text p {
+   font-weight: 600; 
+}
+
+
+.italic {
+   font-style: italic; 
+}
+
+
+.odin-form {
+   box-shadow: 0 0 2px 2px rgb(0 0 0 / .1); 
+   margin-bottom: 20px;
+}
+
+
+.odin-form > h4 {
+    margin-bottom: 20px;
+}
+
+
+.my-form div + div {
+    margin-top: 20px; 
+}
+
+
+.my-form label {
+   display: block; 
+   margin-bottom: 2px;
+   font-size: 0.8rem;
+   text-transform: uppercase;
+   letter-spacing: 2px;
+}
+
+
+.my-form input {
+   width: 100%; 
+   padding: 10px;
+   border: 1px solid gray;
+   border-radius: 4px;
+   outline: none;
+}
+
+
+
+.my-form input:valid {
+   border: 1px solid black; 
+}
+
+
+
+.my-form input:invalid {
+   border: 1px solid red; 
+}
+
+
+.my-form input:focus {
+   border: 1px solid blue;
+   box-shadow: 0 0 2px 2px rgb(0 0 0 / .2); 
+}
+
+
+.btn button {
+   background-color: #596D48;
+   color: #fff;
+   border: none;
+   border-radius: 5px;
+   padding: 12px 30px;
+   font-size: 1rem;
+   margin-bottom: 25px;
+   cursor: pointer;
+}
+
+
+.btn button:hover {
+   background-color: #708a5a; 
+}
+
+
+
+.btn > p > a {
+   text-decoration: none; 
+   color: #596D48;
+}
+
+
+
+
+
+@media screen and (min-width: 800px) {
+    .container { 
+       width: 80%; 
+       display: flex;
+       margin: 20px 0;
+       box-shadow: 0 0 3px 2px rgb(0 0 0 / .2);
+    }
+
+
+    .odin-leave-image {
+       display: block;
+       position: relative;
+       width: 40%;
+    }
+
+
+    .form-section {
+       width: 60%; 
+    }
+
+
+    .odin-leave-image img {
+       max-width: 100%;
+       object-fit: cover; 
+       height: 100%;
+    }
+
+
+    .layer {
+       position: absolute; 
+       top: 150px;
+       width: 100%;
+       z-index: 1;
+       background-color: rgba(40, 42, 38, 0.5);
+       color: #fff;
+       font-size: 1.4rem;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       padding: 10px;
+    }
+
+
+    .layer img {
+       max-width: 60px; 
+    }
+
+
+    .form-intro-text {
+       max-width: 550px; 
+   }
+
+
+
+    .my-form {
+       display: grid;
+       grid-template-columns: repeat(2, 1fr);
+       gap: 30px;
+    }
+
+
+    .my-form div + div {
+       margin-top: 0; 
+   }
+
+
+   .my-form input {
+       padding: 8px;
+    }
+
+
+}
+
